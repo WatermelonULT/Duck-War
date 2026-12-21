@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bjmq0tckp60ux"]
 
 [ext_resource type="Script" uid="uid://8fft3sitt71i" path="res://scripts/player.gd" id="1_p0vlq"]
+[ext_resource type="PackedScene" uid="uid://b8ywplby07n2l" path="res://BossDcuk.glb" id="2_v6fml"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_u0awb"]
 height = 2.1704102
@@ -28,3 +29,6 @@ mesh = SubResource("CapsuleMesh_u0awb")
 [node name="neck_col" type="CollisionShape3D" parent="." unique_id=1285721234]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9405903, 0)
 shape = SubResource("CapsuleShape3D_2vptc")
+
+[node name="BossDcuk" parent="." unique_id=334832126 instance=ExtResource("2_v6fml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.602668, 0, 2.524403)

@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://c2rs5235dbeos"]
 
 [ext_resource type="PackedScene" uid="uid://bjmq0tckp60ux" path="res://scenes/Player.tscn" id="1_yu8qv"]
-[ext_resource type="PackedScene" uid="uid://b4ap14fl2dxed" path="res://duck.glb" id="2_20lp1"]
+[ext_resource type="PackedScene" uid="uid://b7ylpk7l7sa7a" path="res://duck.glb" id="2_20lp1"]
+[ext_resource type="PackedScene" uid="uid://cetdf1s71md78" path="res://dcuk2.glb" id="3_miybl"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_u0awb"]
 
@@ -46,4 +47,7 @@ camera_attributes = SubResource("CameraAttributesPractical_20lp1")
 compositor = SubResource("Compositor_miybl")
 
 [node name="duck" parent="." unique_id=411558441 instance=ExtResource("2_20lp1")]
-transform = Transform3D(1, 0, 0, 0, 0.9999263, 0.012138988, 0, -0.012138988, 0.9999263, -4.122607, 1.626503, 4.7499194)
+transform = Transform3D(1, 0, 0, 0, 0.9999263, 0.012138988, 0, -0.012138988, 0.9999263, -4.122607, 1.3531225, 0.06814909)
+
+[node name="dcuk2" parent="." unique_id=2033669206 instance=ExtResource("3_miybl")]
+transform = Transform3D(1, 0, 0, 0, 0.6715112, -0.7409944, 0, 0.7409944, 0.6715112, 1.9058797, 2.7754223, -2.8355646)
